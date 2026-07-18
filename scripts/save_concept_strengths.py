@@ -11,10 +11,12 @@ from dncbm.utils import common_init, get_sae_ckpt
 
 
 def save_concept_strengths(args, is_cc3m=False):
+    split_filename=f"{args.probe_split}.pth"
+
     if is_cc3m:
-        features_path = os.path.join(args.data_dir_activations["img"], args.probe_split)
+        features_path = os.path.join(args.data_dir_activations["img"], split_filename)
     else:
-        features_path = os.path.join(args.probe_data_dir_activations["img"], args.probe_split)
+        features_path = os.path.join(args.probe_data_dir_activations["img"], split_filename)
     all_features = torch.load(features_path)
 
     print(f"Loaded concepts from: {features_path}")

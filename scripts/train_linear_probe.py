@@ -188,11 +188,11 @@ def main(args):
 
     if args.probe_on_features:
         train_data = torch.load(
-            osp.join(args.probe_data_dir_activations["img"], "train"))
+            osp.join(args.probe_data_dir_activations["img"], "train.pth"))
         train_val_data = torch.load(
-            osp.join(args.probe_data_dir_activations["img"], "train_val"))
+            osp.join(args.probe_data_dir_activations["img"], "train_val.pth"))
         test_data = torch.load(
-            osp.join(args.probe_data_dir_activations["img"], "val"))
+            osp.join(args.probe_data_dir_activations["img"], "val.pth"))
         print(
             f"Getting {args.probe_dataset} features from: {args.probe_features_save_dir}")
     else:

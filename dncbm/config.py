@@ -16,7 +16,7 @@ probe_dataset_root_dir_dict = {
     "places365": "/path/to/dataset/",
     "imagenet": "/path/to/dataset/",
     "cifar10": "/path/to/dataset/",
-    "cifar100": "/path/to/dataset/",
+    "cifar100": "./data/cifar100",
 }
 
 probe_dataset_nclasses_dict = {"places365": 365,

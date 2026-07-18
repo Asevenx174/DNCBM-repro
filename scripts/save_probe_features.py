@@ -57,6 +57,11 @@ class FetchFeatures:
     def save_probe_features(self, probe_dataset):
         "save the train and train_val and val features and labels"
 
+        os.makedirs(
+            args.probe_split_idxs_dir["img"],
+            exist_ok=True,
+        )
+
         if not osp.exists(os.path.join(args.probe_split_idxs_dir['img'], "train_idxs.pth")):
             print(f"\n Labels alreday exist! \n")
             self.dump_idxs()
